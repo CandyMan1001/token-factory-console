@@ -1,0 +1,25 @@
+# Cursor / VS Code
+.cursor/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 依赖目录
+node_modules/
+web/dist/
+venv/
+__pycache__/
+
+# 日志和临时文件
+*.log
+*.tmp
+*.bak
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
